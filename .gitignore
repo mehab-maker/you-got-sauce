@@ -1,0 +1,19 @@
+# Vercel (keep the Vercel project; never commit its local state)
+.vercel
+
+# Cloudflare / Wrangler
+.wrangler
+.dev.vars
+.env
+.env.*
+
+# Node
+node_modules
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local editor/agent config
+opencode.json

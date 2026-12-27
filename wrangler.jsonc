@@ -1,0 +1,13 @@
+{
+  // Cloudflare Workers Static Assets — pure static site, no Worker script needed.
+  // Docs: https://developers.cloudflare.com/workers/static-assets/
+  "name": "you-got-sauce",
+  "compatibility_date": "2026-12-27",
+  "assets": {
+    // Static files live in ./public (index.html, assets/, _headers)
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    // Single-page site: unknown paths fall back to /index.html (200)
+    "not_found_handling": "single-page-application"
+  }
+}
