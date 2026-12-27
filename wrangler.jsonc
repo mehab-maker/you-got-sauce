@@ -2,6 +2,7 @@
   // Cloudflare Workers Static Assets — pure static site, no Worker script needed.
   // Docs: https://developers.cloudflare.com/workers/static-assets/
   "name": "you-got-sauce",
+  "account_id": "2de33bc52d516aaab799f7ce88269a63",
   "compatibility_date": "2026-12-27",
   "assets": {
     // Static files live in ./public (index.html, assets/, _headers)

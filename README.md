@@ -9,7 +9,7 @@ Built as a pitch demo: pure HTML, CSS and vanilla JS — **no backend, no build 
 
 | Host | URL |
 | --- | --- |
-| Cloudflare Workers Static Assets (primary) | _see deploy output / `wrangler deployments list`_ |
+| Cloudflare Workers Static Assets (primary) | https://you-got-sauce.you-got-sauce.workers.dev |
 | Vercel (kept as backup, do not delete) | https://you-got-sauce-five.vercel.app |
 
 ## Project structure
